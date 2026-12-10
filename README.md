@@ -5,3 +5,15 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 - **Profile:** [github.com/snehil-suvas](https://github.com/snehil-suvas)
 - **Primary Language:** C++
 - **Goal:** Build strong problem-solving fundamentals and maintain daily coding consistency.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->

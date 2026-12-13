@@ -28,4 +28,12 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0069-sqrtx) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0125-valid-palindrome) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->

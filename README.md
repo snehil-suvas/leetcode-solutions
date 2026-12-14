@@ -12,6 +12,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0001-two-sum) |
+| [0048-rotate-image](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0048-rotate-image) |
 ## Hash Table
 |  |
 | ------- |
@@ -19,6 +20,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0069-sqrtx) |
 ## Binary Search
 |  |
@@ -36,4 +38,8 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0125-valid-palindrome) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->

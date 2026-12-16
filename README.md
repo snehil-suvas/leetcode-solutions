@@ -13,6 +13,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 | ------- |
 | [0001-two-sum](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0001-two-sum) |
 | [0048-rotate-image](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0066-plus-one) |
 ## Hash Table
 |  |
 | ------- |
@@ -21,6 +22,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0069-sqrtx) |
 ## Binary Search
 |  |

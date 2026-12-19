@@ -14,6 +14,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 | [0001-two-sum](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0001-two-sum) |
 | [0048-rotate-image](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0075-sort-colors) |
 ## Hash Table
 |  |
 | ------- |
@@ -35,6 +36,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0125-valid-palindrome) |
 ## String
 |  |
@@ -60,4 +62,16 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->

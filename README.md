@@ -13,6 +13,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 | ------- |
 | [0001-two-sum](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0001-two-sum) |
 | [0048-rotate-image](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0075-sort-colors) |
 ## Hash Table
@@ -74,4 +75,12 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0075-sort-colors) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->

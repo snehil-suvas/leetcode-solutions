@@ -27,6 +27,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 | [0048-rotate-image](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0319-bulb-switcher) |
 ## Binary Search
 |  |
 | ------- |
@@ -85,4 +86,8 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0053-maximum-subarray) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

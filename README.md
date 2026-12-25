@@ -17,6 +17,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 | [0053-maximum-subarray](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0075-sort-colors) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/snehil-suvas/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -28,6 +29,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 | [0066-plus-one](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0319-bulb-switcher](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0319-bulb-switcher) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/snehil-suvas/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -70,6 +72,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0075-sort-colors) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/snehil-suvas/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Quicksort
 |  |
 | ------- |
@@ -90,4 +93,8 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0319-bulb-switcher) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/snehil-suvas/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->

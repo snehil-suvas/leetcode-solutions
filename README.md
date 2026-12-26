@@ -17,6 +17,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 | [0053-maximum-subarray](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0075-sort-colors) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/snehil-suvas/leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/snehil-suvas/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |

@@ -25,6 +25,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0001-two-sum) |
+| [0389-find-the-difference](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0389-find-the-difference) |
 ## Math
 |  |
 | ------- |
@@ -54,6 +55,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0125-valid-palindrome) |
+| [0389-find-the-difference](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0389-find-the-difference) |
 ## Matrix
 |  |
 | ------- |
@@ -78,6 +80,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0389-find-the-difference](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0976-largest-perimeter-triangle](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/snehil-suvas/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Quicksort
@@ -110,4 +113,8 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->

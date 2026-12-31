@@ -20,6 +20,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 | [0075-sort-colors](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0976-largest-perimeter-triangle](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/snehil-suvas/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/snehil-suvas/leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/snehil-suvas/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -28,6 +29,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 | [0001-two-sum](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0389-find-the-difference](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0389-find-the-difference) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/snehil-suvas/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 ## Math
 |  |
 | ------- |
@@ -59,6 +61,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 | [0049-group-anagrams](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0389-find-the-difference](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0389-find-the-difference) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/snehil-suvas/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 ## Matrix
 |  |
 | ------- |
@@ -121,4 +124,8 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0389-find-the-difference) |
+## Counting
+|  |
+| ------- |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/snehil-suvas/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 <!---LeetCode Topics End-->

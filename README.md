@@ -22,6 +22,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 | [0766-toeplitz-matrix](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0766-toeplitz-matrix) |
 | [0976-largest-perimeter-triangle](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/snehil-suvas/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [1357-apply-discount-every-n-orders](https://github.com/snehil-suvas/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/snehil-suvas/leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/snehil-suvas/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -31,6 +32,7 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 | [0049-group-anagrams](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0389-find-the-difference](https://github.com/snehil-suvas/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/snehil-suvas/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [1357-apply-discount-every-n-orders](https://github.com/snehil-suvas/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Math
 |  |
 | ------- |
@@ -130,4 +132,8 @@ Automated archive of my Data Structures & Algorithms practice on LeetCode, synce
 |  |
 | ------- |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/snehil-suvas/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/snehil-suvas/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
